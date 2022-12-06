@@ -20,44 +20,17 @@ So we create an app that supports matching between pet owners and pet sitters in
 Busy pet owners who are unable to take care of their pets
 
 ## Content
-* ### Login Page
-
-![login](https://postfiles.pstatic.net/MjAyMDA0MjNfNzIg/MDAxNTg3NjEyMDEwNTIz.lJ9tlSzOYO8a4lwbtEZpLjCCFRoP3OjCc5iBpIJeZ10g.X42kSLp0m4307rhPMhMPKb7yauOhVAEPJkQWNk1ve0og.PNG.sg51230/login.png?type=w773)
-
-* ### Choose the position you want to use
-
-![position](https://postfiles.pstatic.net/MjAyMDA0MjNfNTYg/MDAxNTg3NjE0MDcyODcz.NCZ3D0uHHEO7O3UGdP_cUHcOEzkj69OT_mhsNWD1Rggg.oCsotKp0vxLOP29SEnbudu3tLb0SsqX4AGjkHvGHwRsg.PNG.sg51230/position.png?type=w773)
-
-* ### Customer Position
-
-![customer1](https://postfiles.pstatic.net/MjAyMDA0MjNfMTYz/MDAxNTg3NjE1NDcxODQ5.ccK7Kt8yOkcmGtDadjd_tMbwjk0h3qAuDvCl_jtGiwYg.sT14HG2PazPtQ-Kh47Ru2eDKmr9xQbazEBjDGLQLTIAg.PNG.sg51230/customer1.png?type=w773)
-
-**If you enter the customer's position, you will see a list of butlers.**
-
-
-
-![customer2](https://postfiles.pstatic.net/MjAyMDA0MjNfODUg/MDAxNTg3NjE2NTcxNjYx.-acIx-ji-T8JwOwM_xIbPrAYpZ1o4qtUg-YyiYxmePQg.9rUFS1O2WsrE1QVeEBAE8utuTqVsDamKe2qD5wHYM1Ag.PNG.sg51230/customer2.png?type=w773)
-
-**Customer can select pet sitter from the list to see information about it and other customer reviews.**
-
-**When customer press the reservation button, customer enter the date, option and information that the pet cannot eat the food.**
-
-
-![chatting](https://postfiles.pstatic.net/MjAyMDA0MjNfMTY0/MDAxNTg3NjIzOTI5MTc4.r9HlRg4GFjONFoijBj7lL3o6SQek29GHi2ZezVvcPSEg.s6U1rqglr1Kr2qK-nStzFkGrJSrOb8dxlhKtKgVCgkwg.PNG.sg51230/chatting.png?type=w773)
-
-**A chat function for smooth communication between a customer and a pet sitter is provided.**
-
-* ### Butler Position
-
-![walk](https://postfiles.pstatic.net/MjAyMDA0MjNfOCAg/MDAxNTg3NjIzOTI5MjA1.n59B2PJ_Vp0WvbqZyiA6bAe4Uqh0vZOyR_1LH3T8vakg.KYXdBuHqaP3SFeKQO84h7Wn-XG-sS9F6bwZ3omXw-Dog.PNG.sg51230/butler1.png?type=w773)
-
-**From the butler's point of view, you can see the reserved list of customer. Also, the pet can be managed.**
-**A walking distance measuring function uses GPS to measure how long the pet took a walk.**
-
-![ocr](https://postfiles.pstatic.net/MjAyMDA0MjNfMjU3/MDAxNTg3NjIzOTI5MjM5.bpvArU2Yal6vw-Nczs6Pqb6KDS4o2vstaU7Iu-RV1S8g.29ombL_IQAn0pxSLNclF1TS8ZGz7JF7AJyXoCQz9cesg.PNG.sg51230/butler2.png?type=w773)
-
-**The allergy checking function uses OCR technology to determine whether a pet can ingest food.**
-
+![슬라이드7](https://user-images.githubusercontent.com/63048392/125196431-e631e980-e294-11eb-9bee-2fee00a00a12.PNG)
+![슬라이드8](https://user-images.githubusercontent.com/63048392/125196451-fa75e680-e294-11eb-9027-0cf41fd95fda.PNG)
+![슬라이드10](https://user-images.githubusercontent.com/63048392/125196875-7c1a4400-e296-11eb-856a-c768cd765dda.PNG)
+![슬라이드12](https://user-images.githubusercontent.com/63048392/125196876-7fadcb00-e296-11eb-8ba9-601eb86469f5.PNG)
+![슬라이드14](https://user-images.githubusercontent.com/63048392/125196888-83d9e880-e296-11eb-9826-cce519c679e5.PNG)
+![슬라이드15](https://user-images.githubusercontent.com/63048392/125196891-85a3ac00-e296-11eb-86a7-437a37c7f59d.PNG)
+![슬라이드16](https://user-images.githubusercontent.com/63048392/125196895-876d6f80-e296-11eb-8ac2-3b2bc3c334fb.PNG)
+![슬라이드17](https://user-images.githubusercontent.com/63048392/125196898-889e9c80-e296-11eb-8957-1163e2faef0a.PNG)
+![슬라이드18](https://user-images.githubusercontent.com/63048392/125196901-89cfc980-e296-11eb-98f6-391549ceb9eb.PNG)
+![슬라이드19](https://user-images.githubusercontent.com/63048392/125196902-8b998d00-e296-11eb-9171-8b4be8c3137c.PNG)
+![슬라이드20](https://user-images.githubusercontent.com/63048392/125196905-8dfbe700-e296-11eb-9307-4e4155a019bc.PNG)
 ## Key Feature
 
 1. Prepare matching service through DB and Network
